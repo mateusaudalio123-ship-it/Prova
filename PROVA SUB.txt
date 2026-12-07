@@ -1,0 +1,69 @@
+1. Para que serve o comando printf() na Linguagem C?
+b) Exibir informações na tela.
+
+2. Qual é a função do comando scanf()?
+c) Receber dados digitados pelo usuário.
+
+3. Qual tipo de variável é utilizado para armazenar números inteiros?
+b) Int
+
+4. O tipo char é utilizado para armazenar:
+c) Um caractere.
+
+5. Qual especificador de formato é utilizado para apresentar um valor do tipo int?
+c) %d
+
+6. (6 pontos) Declare uma variável chamada idade, do tipo inteiro (int), e atribua a ela o valor 18.
+
+#include <stdio.h>
+int idade;
+
+int main()
+{
+   idade == 18;
+   printf("%d", idade);
+   
+}
+
+7. Escreva um comando printf() para exibir a mensagem:
+"Olá, mundo!"
+
+#include <stdio.h>
+int main()
+{
+    printf("Olá, mundo!");
+}
+
+8. Crie um programa em C que declare uma variável int chamada numero, receba um número digitado pelo usuário usando scanf() e mostre esse número usando printf().
+
+#include <stdio.h>
+
+int numero;
+int main()
+{
+    printf("Informe seu numero?");
+    scanf("%d", &numero);
+
+    printf("O numero informado é: %d", numero);
+}
+
+9. Crie um programa que declare uma variável char chamada letra, receba uma letra pelo teclado usando scanf() e mostre a letra na tela usando printf().
+
+#include <stdio.h>
+
+int main()
+{
+    char letra;
+
+    printf("Informe uma letra?");
+    scanf("%c", &letra);
+
+    printf("A letra informada e: %c", letra);
+}
+
+10. (6 pontos) Observe o código abaixo:
+Qual valor será exibido para idade?
+20 anos.
+
+
+
